@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Four-Operation Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="calculator-card" aria-labelledby="calc-title">
+      <header class="calculator-header">
+        <p class="eyebrow">Milestone 5</p>
+        <h1 id="calc-title">Four-Operation Calculator</h1>
+        <p class="subtitle">Enter two numbers and choose an operation below.</p>
+      </header>
+
+      <div class="inputs-grid">
+        <div class="field">
+          <label for="a">First number</label>
+          <input id="a" type="number" step="any" placeholder="e.g. 12">
+        </div>
+        <div class="field">
+          <label for="b">Second number</label>
+          <input id="b" type="number" step="any" placeholder="e.g. 4">
+        </div>
+      </div>
+
+      <div id="operations" class="operations" role="group" aria-label="Calculator operations">
+        <button type="button" data-op="+">
+          <span class="op-symbol" aria-hidden="true">+</span>
+          <span>Add</span>
+        </button>
+        <button type="button" data-op="-">
+          <span class="op-symbol" aria-hidden="true">&minus;</span>
+          <span>Subtract</span>
+        </button>
+        <button type="button" data-op="*">
+          <span class="op-symbol" aria-hidden="true">&times;</span>
+          <span>Multiply</span>
+        </button>
+        <button type="button" data-op="/">
+          <span class="op-symbol" aria-hidden="true">&divide;</span>
+          <span>Divide</span>
+        </button>
+      </div>
+
+      <div id="result-panel" class="result-panel" aria-live="polite">
+        <span class="result-label" id="result-label">Result</span>
+        <p id="result" role="status">Enter two numbers and select an operation.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
